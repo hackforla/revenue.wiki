@@ -9,6 +9,6 @@ Welcome to the Revenue wiki!
 
 * Project One Sheets:
   * [Completed One Sheets](https://github.com/hackforla/product-management/tree/master/project-one-sheets)
-  *   [Issue for tracking updates](https://github.com/hackforla/product-management/issues/3)
-* Onboarding:
-  *   [Hack for LA deck](https://docs.google.com/presentation/d/12YxUxDE3yCSws4k6XxRjBqKN36K8QHGuH--QYiqs6rM/edit#slide=id.gc6e5a81019_1_0)
+  * [Issue for tracking updates](https://github.com/hackforla/product-management/issues/3)
+* Marketing:
+  * [Hack for LA deck](https://docs.google.com/presentation/d/12YxUxDE3yCSws4k6XxRjBqKN36K8QHGuH--QYiqs6rM/edit#slide=id.gc6e5a81019_1_0)
